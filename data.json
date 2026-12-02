@@ -1,29 +1,28 @@
 {
-  "generatedAt": "2026-12-01(화) 23:21 KST",
+  "generatedAt": "2026-12-03(목) 05:09 KST",
   "items": [
     {
-      "keyword": "스페이스x",
+      "keyword": "박재현",
       "category": "연예",
       "catKey": "culture",
-      "reason": "스페이스X 깜짝 소식에 급등…하루 만에 24% 뛴 한국 기업",
+      "reason": "&apos;서프라이즈 간판&apos; 박재현 &quot;月수입 150만원&quot; 이혼 생활고... 은퇴→베트남 카페서 50살에 &apos;새 시작&apos;",
       "series": [
-        65.46,
-        58.53,
-        62.66,
-        63.53,
-        45.17,
-        16.32,
-        46.26,
-        69.97,
-        62.26,
-        88.58,
-        90.84,
-        56.95,
-        58.71,
-        100
+        15.71,
+        12.39,
+        11.57,
+        13.68,
+        12.32,
+        14.58,
+        28.88,
+        31.39,
+        27.08,
+        19.92,
+        22.66,
+        30.62,
+        21.26,
+        36.74
       ],
       "dates": [
-        "11/17",
         "11/18",
         "11/19",
         "11/20",
@@ -36,107 +35,107 @@
         "11/27",
         "11/28",
         "11/29",
-        "11/30"
+        "11/30",
+        "12/01"
       ],
-      "deltaPct": 70,
-      "latest": 100,
+      "deltaPct": 73,
+      "latest": 36.74,
       "seriesLabel": "최근 14일",
       "subKeywords": [
         {
-          "keyword": "스페이스x 근황",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "스페이스x 프로필",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "스페이스x 나이",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "스페이스x 열애설",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "스페이스x 논란",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "스페이스x 사건",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "스페이스x 반응",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "스페이스x 정리",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "스페이스x 이유",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "스페이스x 뜻",
+          "keyword": "박재현 근황",
           "volume": "하",
           "trend": "유지",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "박재현 프로필",
+          "volume": "상",
+          "trend": "하락",
+          "competition": "하",
+          "reason": "검색 지수 19.3, 전일대비 -19%."
+        },
+        {
+          "keyword": "박재현 나이",
+          "volume": "하",
+          "trend": "유지",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "박재현 열애설",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "박재현 논란",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "박재현 사건",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "박재현 반응",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "박재현 정리",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "박재현 이유",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "박재현 뜻",
+          "volume": "하",
+          "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         }
       ]
     },
     {
-      "keyword": "박진영",
+      "keyword": "블루 아카이브",
       "category": "연예",
       "catKey": "culture",
-      "reason": "매일유업, &apos;매일두유&apos; 모델로 배우 박진영 발탁",
+      "reason": "핵심 개발정보 유출 의혹에…넥슨 노조 “동료 노력·신뢰 훼손”",
       "series": [
-        45.46,
-        37.74,
-        32.37,
-        34.72,
-        44.05,
-        65.28,
-        53.92,
-        44.16,
-        39.41,
-        34.67,
-        35.5,
-        40.39,
-        61.1,
-        100
+        41.15,
+        75.54,
+        53.31,
+        45.84,
+        40.91,
+        40.05,
+        43.23,
+        31.51,
+        29.09,
+        29.82,
+        32.67,
+        33.47,
+        35.67,
+        56.15
       ],
       "dates": [
-        "11/17",
         "11/18",
         "11/19",
         "11/20",
@@ -149,107 +148,107 @@
         "11/27",
         "11/28",
         "11/29",
-        "11/30"
+        "11/30",
+        "12/01"
       ],
-      "deltaPct": 64,
-      "latest": 100,
+      "deltaPct": 57,
+      "latest": 56.15,
       "seriesLabel": "최근 14일",
       "subKeywords": [
         {
-          "keyword": "박진영 근황",
-          "volume": "하",
-          "trend": "유지",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "박진영 프로필",
-          "volume": "상",
-          "trend": "상승",
-          "competition": "중",
-          "reason": "검색 지수 82.26, 전일대비 +29%."
-        },
-        {
-          "keyword": "박진영 나이",
-          "volume": "상",
-          "trend": "상승",
-          "competition": "중",
-          "reason": "검색 지수 50.75, 전일대비 +43%."
-        },
-        {
-          "keyword": "박진영 열애설",
-          "volume": "하",
-          "trend": "상승",
-          "competition": "중",
-          "reason": "검색 지수 2.54, 전일대비 +192%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "박진영 논란",
-          "volume": "하",
-          "trend": "상승",
-          "competition": "중",
-          "reason": "검색 지수 0.27, 전일대비 +42%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "박진영 사건",
+          "keyword": "블루 아카이브 근황",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "박진영 반응",
+          "keyword": "블루 아카이브 프로필",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "박진영 정리",
+          "keyword": "블루 아카이브 나이",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "박진영 이유",
+          "keyword": "블루 아카이브 열애설",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "박진영 뜻",
+          "keyword": "블루 아카이브 논란",
           "volume": "상",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 100, 전일대비 +100%."
+        },
+        {
+          "keyword": "블루 아카이브 사건",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "블루 아카이브 반응",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "블루 아카이브 정리",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "블루 아카이브 이유",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "블루 아카이브 뜻",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         }
       ]
     },
     {
-      "keyword": "법률저널",
+      "keyword": "관광객",
       "category": "연예",
       "catKey": "culture",
-      "reason": "Google 실시간 트렌드 상위 키워드 (트래픽 500+).",
+      "reason": "서울 방문 외국인 관광객 열달만에 1480만 명…역대 최다",
       "series": [
-        0.91,
-        1.04,
-        1.03,
-        0.87,
-        0.68,
-        0.52,
-        0.91,
-        0.92,
-        0.91,
-        0.89,
-        0.82,
-        0.62,
-        0.5,
-        0.79
+        1.16,
+        1.59,
+        0.86,
+        1.35,
+        1.16,
+        1.53,
+        2.11,
+        0.8,
+        1.81,
+        1.78,
+        1.62,
+        1.47,
+        1.56,
+        1.9
       ],
       "dates": [
-        "11/17",
         "11/18",
         "11/19",
         "11/20",
@@ -262,446 +261,107 @@
         "11/27",
         "11/28",
         "11/29",
-        "11/30"
+        "11/30",
+        "12/01"
       ],
-      "deltaPct": 58,
-      "latest": 0.79,
+      "deltaPct": 22,
+      "latest": 1.9,
       "seriesLabel": "최근 14일",
       "subKeywords": [
         {
-          "keyword": "법률저널 근황",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "법률저널 프로필",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "법률저널 나이",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "법률저널 열애설",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "법률저널 논란",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "법률저널 사건",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "법률저널 반응",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "법률저널 정리",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "법률저널 이유",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "법률저널 뜻",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        }
-      ]
-    },
-    {
-      "keyword": "fifa",
-      "category": "연예",
-      "catKey": "culture",
-      "reason": "Korean Sport &amp; Olympic Committee and FIFA Clash Over Football Association Election Reform",
-      "series": [
-        0.52,
-        0.75,
-        1.44,
-        0.61,
-        0.44,
-        0.69,
-        0.71,
-        0.74,
-        1.86,
-        1.11,
-        1.44,
-        0.71,
-        0.38,
-        0.59
-      ],
-      "dates": [
-        "11/17",
-        "11/18",
-        "11/19",
-        "11/20",
-        "11/21",
-        "11/22",
-        "11/23",
-        "11/24",
-        "11/25",
-        "11/26",
-        "11/27",
-        "11/28",
-        "11/29",
-        "11/30"
-      ],
-      "deltaPct": 55,
-      "latest": 0.59,
-      "seriesLabel": "최근 14일",
-      "subKeywords": [
-        {
-          "keyword": "fifa 근황",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "fifa 프로필",
+          "keyword": "관광객 근황",
           "volume": "하",
           "trend": "신규",
           "competition": "중",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "fifa 나이",
+          "keyword": "관광객 프로필",
           "volume": "하",
           "trend": "신규",
           "competition": "중",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "fifa 열애설",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "fifa 논란",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "fifa 사건",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "fifa 반응",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "fifa 정리",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "fifa 이유",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "fifa 뜻",
-          "volume": "하",
-          "trend": "하락",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 -100%. (참고값, 개별 검증 전)"
-        }
-      ]
-    },
-    {
-      "keyword": "지 창욱 김지원",
-      "category": "연예",
-      "catKey": "culture",
-      "reason": "온라인발 열애설에…김지원 측 “사실무근, 사진 속 인물 아냐”·지창욱 측 “공식입장 無”",
-      "series": [
-        0.12,
-        0.07,
-        0.06,
-        0.12,
-        0.23,
-        0.09,
-        0.07,
-        0.08,
-        0.06,
-        0.06,
-        0.05,
-        0.14,
-        0.94,
-        1.29
-      ],
-      "dates": [
-        "11/17",
-        "11/18",
-        "11/19",
-        "11/20",
-        "11/21",
-        "11/22",
-        "11/23",
-        "11/24",
-        "11/25",
-        "11/26",
-        "11/27",
-        "11/28",
-        "11/29",
-        "11/30"
-      ],
-      "deltaPct": 37,
-      "latest": 1.29,
-      "seriesLabel": "최근 14일",
-      "subKeywords": [
-        {
-          "keyword": "지 창욱 김지원 근황",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "지 창욱 김지원 프로필",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "지 창욱 김지원 나이",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "지 창욱 김지원 열애설",
-          "volume": "상",
-          "trend": "상승",
-          "competition": "하",
-          "reason": "검색 지수 100, 전일대비 +29%."
-        },
-        {
-          "keyword": "지 창욱 김지원 논란",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "지 창욱 김지원 사건",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "지 창욱 김지원 반응",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "지 창욱 김지원 정리",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "지 창욱 김지원 이유",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "지 창욱 김지원 뜻",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        }
-      ]
-    },
-    {
-      "keyword": "대전",
-      "category": "연예",
-      "catKey": "culture",
-      "reason": "[속보] 대전서 여성 흉기로 찌르고 달아난 30대 남성 검거···피해자 사망",
-      "series": [
-        13.17,
-        12.36,
-        13.15,
-        14.06,
-        11.81,
-        10.62,
-        13.3,
-        13.08,
-        12.1,
-        11.73,
-        12.98,
-        11.78,
-        10.55,
-        13.6
-      ],
-      "dates": [
-        "11/17",
-        "11/18",
-        "11/19",
-        "11/20",
-        "11/21",
-        "11/22",
-        "11/23",
-        "11/24",
-        "11/25",
-        "11/26",
-        "11/27",
-        "11/28",
-        "11/29",
-        "11/30"
-      ],
-      "deltaPct": 29,
-      "latest": 13.6,
-      "seriesLabel": "최근 14일",
-      "subKeywords": [
-        {
-          "keyword": "대전 근황",
+          "keyword": "관광객 나이",
           "volume": "하",
           "trend": "신규",
           "competition": "상",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "대전 프로필",
+          "keyword": "관광객 열애설",
           "volume": "하",
           "trend": "신규",
-          "competition": "상",
+          "competition": "중",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "대전 나이",
+          "keyword": "관광객 논란",
           "volume": "하",
           "trend": "신규",
-          "competition": "상",
+          "competition": "중",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "대전 열애설",
+          "keyword": "관광객 사건",
           "volume": "하",
           "trend": "신규",
-          "competition": "상",
+          "competition": "중",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "대전 논란",
+          "keyword": "관광객 반응",
           "volume": "하",
           "trend": "신규",
-          "competition": "상",
+          "competition": "중",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "대전 사건",
-          "volume": "상",
-          "trend": "신규",
-          "competition": "상",
-          "reason": "검색 지수 47.5, 전일대비 +100%."
-        },
-        {
-          "keyword": "대전 반응",
+          "keyword": "관광객 정리",
           "volume": "하",
           "trend": "신규",
-          "competition": "상",
+          "competition": "중",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "대전 정리",
+          "keyword": "관광객 이유",
           "volume": "하",
           "trend": "신규",
-          "competition": "상",
+          "competition": "중",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "대전 이유",
+          "keyword": "관광객 뜻",
           "volume": "하",
-          "trend": "유지",
-          "competition": "상",
+          "trend": "신규",
+          "competition": "중",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "대전 뜻",
-          "volume": "상",
-          "trend": "유지",
-          "competition": "상",
-          "reason": "검색 지수 52.5, 전일대비 -5%."
         }
       ]
     },
     {
-      "keyword": "일산",
+      "keyword": "검사",
       "category": "연예",
       "catKey": "culture",
-      "reason": "&apos;25억 vs 5억이라니&apos;…분당 집값 날아갈 때 일산 울었다",
+      "reason": "법무부, 박상용 검사에 10일 검사징계위 출석 통보",
       "series": [
-        4.27,
+        4.49,
+        5.02,
+        4.12,
+        3.71,
+        3.67,
+        4.21,
+        4.22,
+        4.04,
+        4.39,
         4.14,
-        3.8,
-        4.43,
-        4.58,
-        3.96,
-        4.36,
-        4.07,
-        4.53,
-        4.5,
-        4.36,
-        4.35,
-        3.94,
-        4.52
+        3.72,
+        3.99,
+        4.66,
+        4.64
       ],
       "dates": [
-        "11/17",
         "11/18",
         "11/19",
         "11/20",
@@ -714,89 +374,90 @@
         "11/27",
         "11/28",
         "11/29",
-        "11/30"
+        "11/30",
+        "12/01"
       ],
-      "deltaPct": 15,
-      "latest": 4.52,
+      "deltaPct": 0,
+      "latest": 4.64,
       "seriesLabel": "최근 14일",
       "subKeywords": [
         {
-          "keyword": "일산 근황",
+          "keyword": "검사 근황",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "상",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "일산 프로필",
+          "keyword": "검사 프로필",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "상",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "일산 나이",
+          "keyword": "검사 나이",
           "volume": "하",
           "trend": "신규",
           "competition": "상",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "일산 열애설",
+          "keyword": "검사 열애설",
           "volume": "하",
           "trend": "신규",
           "competition": "상",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "일산 논란",
+          "keyword": "검사 논란",
           "volume": "하",
           "trend": "신규",
           "competition": "상",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "일산 사건",
+          "keyword": "검사 사건",
           "volume": "하",
           "trend": "신규",
           "competition": "상",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "일산 반응",
+          "keyword": "검사 반응",
           "volume": "하",
           "trend": "신규",
           "competition": "상",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "일산 정리",
+          "keyword": "검사 정리",
           "volume": "하",
           "trend": "신규",
           "competition": "상",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "일산 이유",
+          "keyword": "검사 이유",
           "volume": "하",
           "trend": "신규",
           "competition": "상",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "일산 뜻",
+          "keyword": "검사 뜻",
           "volume": "상",
           "trend": "하락",
           "competition": "상",
-          "reason": "검색 지수 50, 전일대비 -50%."
+          "reason": "검색 지수 71.43, 전일대비 -29%."
         }
       ]
     },
     {
-      "keyword": "훈련기",
+      "keyword": "리버풀 대 선덜랜드",
       "category": "연예",
       "catKey": "culture",
-      "reason": "미 해군 훈련기 최대 216대…이탈리아 기체는 남고 한국 T-50은 빠졌다",
+      "reason": "이라올라: 에버튼전 승리 못해 승점 2점 잃은 기분이지만, 승점 1점도 최악은 아니다",
       "series": [
         0,
         0,
@@ -814,7 +475,6 @@
         0
       ],
       "dates": [
-        "11/17",
         "11/18",
         "11/19",
         "11/20",
@@ -827,89 +487,90 @@
         "11/27",
         "11/28",
         "11/29",
-        "11/30"
+        "11/30",
+        "12/01"
       ],
       "deltaPct": 0,
       "latest": 0,
       "seriesLabel": "최근 14일",
       "subKeywords": [
         {
-          "keyword": "훈련기 근황",
+          "keyword": "리버풀 대 선덜랜드 근황",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "훈련기 프로필",
+          "keyword": "리버풀 대 선덜랜드 프로필",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "훈련기 나이",
+          "keyword": "리버풀 대 선덜랜드 나이",
           "volume": "하",
           "trend": "신규",
-          "competition": "상",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "훈련기 열애설",
+          "keyword": "리버풀 대 선덜랜드 열애설",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "훈련기 논란",
+          "keyword": "리버풀 대 선덜랜드 논란",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "훈련기 사건",
+          "keyword": "리버풀 대 선덜랜드 사건",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "훈련기 반응",
+          "keyword": "리버풀 대 선덜랜드 반응",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "훈련기 정리",
+          "keyword": "리버풀 대 선덜랜드 정리",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "훈련기 이유",
+          "keyword": "리버풀 대 선덜랜드 이유",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "훈련기 뜻",
+          "keyword": "리버풀 대 선덜랜드 뜻",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         }
       ]
     },
     {
-      "keyword": "조호르 fc 대 대전",
+      "keyword": "맨 시티 대 리즈 유나이티드",
       "category": "연예",
       "catKey": "culture",
-      "reason": "[현장라인업] K리그의 무덤에서 대전의 선택은 변칙 투톱...마사-서진수 선봉",
+      "reason": "Liverpool vs. Sunderland (Dec 2, 2026) Team Stats",
       "series": [
         0,
         0,
@@ -927,7 +588,6 @@
         0
       ],
       "dates": [
-        "11/17",
         "11/18",
         "11/19",
         "11/20",
@@ -940,77 +600,78 @@
         "11/27",
         "11/28",
         "11/29",
-        "11/30"
+        "11/30",
+        "12/01"
       ],
       "deltaPct": 0,
       "latest": 0,
       "seriesLabel": "최근 14일",
       "subKeywords": [
         {
-          "keyword": "조호르 fc 대 대전 근황",
+          "keyword": "맨 시티 대 리즈 유나이티드 근황",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "조호르 fc 대 대전 프로필",
+          "keyword": "맨 시티 대 리즈 유나이티드 프로필",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "조호르 fc 대 대전 나이",
+          "keyword": "맨 시티 대 리즈 유나이티드 나이",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "조호르 fc 대 대전 열애설",
+          "keyword": "맨 시티 대 리즈 유나이티드 열애설",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "조호르 fc 대 대전 논란",
+          "keyword": "맨 시티 대 리즈 유나이티드 논란",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "조호르 fc 대 대전 사건",
+          "keyword": "맨 시티 대 리즈 유나이티드 사건",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "조호르 fc 대 대전 반응",
+          "keyword": "맨 시티 대 리즈 유나이티드 반응",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "조호르 fc 대 대전 정리",
+          "keyword": "맨 시티 대 리즈 유나이티드 정리",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "조호르 fc 대 대전 이유",
+          "keyword": "맨 시티 대 리즈 유나이티드 이유",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "조호르 fc 대 대전 뜻",
+          "keyword": "맨 시티 대 리즈 유나이티드 뜻",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
@@ -1019,28 +680,27 @@
       ]
     },
     {
-      "keyword": "김우빈",
+      "keyword": "첼시 대 크리스털 팰리스",
       "category": "연예",
       "catKey": "culture",
-      "reason": "틈만나면, : 유재석×유연석×김우빈×양현민, 더 커진 부담감 이겨내고 도전한 틈 미션 2단계",
+      "reason": "성적 부진에 선수단 ‘불화설’까지…첼시 출신 프티 “엉망진창. 어린 선수들이 베테랑 존중하지 않아”",
       "series": [
-        13.16,
-        19.72,
-        13.67,
-        15.1,
-        14.4,
-        12.96,
-        10.54,
-        19.57,
-        17.65,
-        16.12,
-        18.68,
-        21.16,
-        21.15,
-        19.19
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
       ],
       "dates": [
-        "11/17",
         "11/18",
         "11/19",
         "11/20",
@@ -1053,81 +713,421 @@
         "11/27",
         "11/28",
         "11/29",
-        "11/30"
+        "11/30",
+        "12/01"
       ],
-      "deltaPct": -9,
-      "latest": 19.19,
+      "deltaPct": 0,
+      "latest": 0,
       "seriesLabel": "최근 14일",
       "subKeywords": [
         {
-          "keyword": "김우빈 근황",
+          "keyword": "첼시 대 크리스털 팰리스 근황",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "김우빈 프로필",
+          "keyword": "첼시 대 크리스털 팰리스 프로필",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "첼시 대 크리스털 팰리스 나이",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "첼시 대 크리스털 팰리스 열애설",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "첼시 대 크리스털 팰리스 논란",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "첼시 대 크리스털 팰리스 사건",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "첼시 대 크리스털 팰리스 반응",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "첼시 대 크리스털 팰리스 정리",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "첼시 대 크리스털 팰리스 이유",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "첼시 대 크리스털 팰리스 뜻",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        }
+      ]
+    },
+    {
+      "keyword": "real sociedad vs real madrid",
+      "category": "연예",
+      "catKey": "culture",
+      "reason": "Real Sociedad - Real Madrid, en directo, el partido de LaLiga en vivo| El Real Madrid golea a la Real Sociedad y se reengancha a la pelea por LaLiga",
+      "series": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "dates": [
+        "11/18",
+        "11/19",
+        "11/20",
+        "11/21",
+        "11/22",
+        "11/23",
+        "11/24",
+        "11/25",
+        "11/26",
+        "11/27",
+        "11/28",
+        "11/29",
+        "11/30",
+        "12/01"
+      ],
+      "deltaPct": 0,
+      "latest": 0,
+      "seriesLabel": "최근 14일",
+      "subKeywords": [
+        {
+          "keyword": "real sociedad vs real madrid 근황",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "real sociedad vs real madrid 프로필",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "real sociedad vs real madrid 나이",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "real sociedad vs real madrid 열애설",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "real sociedad vs real madrid 논란",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "real sociedad vs real madrid 사건",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "real sociedad vs real madrid 반응",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "real sociedad vs real madrid 정리",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "real sociedad vs real madrid 이유",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "real sociedad vs real madrid 뜻",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        }
+      ]
+    },
+    {
+      "keyword": "레알 소시에다드 대 레알 마드리드",
+      "category": "연예",
+      "catKey": "culture",
+      "reason": "경기 프리뷰: 레알 소시에다드 vs 레알 마드리드, 12월 3일 새벽 1시: 기쁨을 되찾기 위한 노력.",
+      "series": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "dates": [
+        "11/18",
+        "11/19",
+        "11/20",
+        "11/21",
+        "11/22",
+        "11/23",
+        "11/24",
+        "11/25",
+        "11/26",
+        "11/27",
+        "11/28",
+        "11/29",
+        "11/30",
+        "12/01"
+      ],
+      "deltaPct": 0,
+      "latest": 0,
+      "seriesLabel": "최근 14일",
+      "subKeywords": [
+        {
+          "keyword": "레알 소시에다드 대 레알 마드리드 근황",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "레알 소시에다드 대 레알 마드리드 프로필",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "레알 소시에다드 대 레알 마드리드 나이",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "레알 소시에다드 대 레알 마드리드 열애설",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "레알 소시에다드 대 레알 마드리드 논란",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "레알 소시에다드 대 레알 마드리드 사건",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "레알 소시에다드 대 레알 마드리드 반응",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "레알 소시에다드 대 레알 마드리드 정리",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "레알 소시에다드 대 레알 마드리드 이유",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "레알 소시에다드 대 레알 마드리드 뜻",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        }
+      ]
+    },
+    {
+      "keyword": "gtc",
+      "category": "연예",
+      "catKey": "culture",
+      "reason": "The Most Glaring Contradiction in Jensen Huang’s Testimony",
+      "series": [
+        0.62,
+        0.83,
+        0.53,
+        0.38,
+        0.35,
+        0.76,
+        1.63,
+        1.98,
+        1.61,
+        1.43,
+        0.83,
+        1.23,
+        3.24,
+        2.73
+      ],
+      "dates": [
+        "11/18",
+        "11/19",
+        "11/20",
+        "11/21",
+        "11/22",
+        "11/23",
+        "11/24",
+        "11/25",
+        "11/26",
+        "11/27",
+        "11/28",
+        "11/29",
+        "11/30",
+        "12/01"
+      ],
+      "deltaPct": -16,
+      "latest": 2.73,
+      "seriesLabel": "최근 14일",
+      "subKeywords": [
+        {
+          "keyword": "gtc 근황",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "gtc 프로필",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "gtc 나이",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "gtc 열애설",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "gtc 논란",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "gtc 사건",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "gtc 반응",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "gtc 정리",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "gtc 이유",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "gtc 뜻",
           "volume": "상",
           "trend": "하락",
           "competition": "하",
-          "reason": "검색 지수 16.67, 전일대비 -29%."
-        },
-        {
-          "keyword": "김우빈 나이",
-          "volume": "상",
-          "trend": "하락",
-          "competition": "중",
-          "reason": "검색 지수 21.92, 전일대비 -43%."
-        },
-        {
-          "keyword": "김우빈 열애설",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "김우빈 논란",
-          "volume": "하",
-          "trend": "유지",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "김우빈 사건",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "김우빈 반응",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "김우빈 정리",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "김우빈 이유",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "김우빈 뜻",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+          "reason": "검색 지수 66.67, 전일대비 -33%."
         }
       ]
     }
