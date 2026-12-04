@@ -1,481 +1,28 @@
 {
-  "generatedAt": "2026-12-04(금) 08:50 KST",
+  "generatedAt": "2026-12-04(금) 21:59 KST",
   "items": [
     {
-      "keyword": "군수산업",
+      "keyword": "조윤희",
       "category": "연예",
       "catKey": "culture",
-      "reason": "[특징주] 방산주, 연말 수주확대 기대감에 강세(종합)",
+      "reason": "&quot;딸, 아빠 닮아 고맙다&quot;…&apos;이혼&apos; 조윤희, 전남편 이동건 언급",
       "series": [
-        0.01,
-        0,
-        0,
-        0.01,
-        0.02,
-        0,
-        0.01,
-        0.01,
-        0,
-        0.01,
-        0,
-        0.01,
-        0.01,
-        0.02
-      ],
-      "dates": [
-        "11/19",
-        "11/20",
-        "11/21",
-        "11/22",
-        "11/23",
-        "11/24",
-        "11/25",
-        "11/26",
-        "11/27",
-        "11/28",
-        "11/29",
-        "11/30",
-        "12/01",
-        "12/02"
-      ],
-      "deltaPct": 100,
-      "latest": 0.02,
-      "seriesLabel": "최근 14일",
-      "subKeywords": [
-        {
-          "keyword": "군수산업 근황",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "군수산업 프로필",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "군수산업 나이",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "군수산업 열애설",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "군수산업 논란",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "군수산업 사건",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "군수산업 반응",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "군수산업 정리",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "군수산업 이유",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "군수산업 뜻",
-          "volume": "상",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 72.73, 전일대비 +100%."
-        }
-      ]
-    },
-    {
-      "keyword": "기상청",
-      "category": "연예",
-      "catKey": "culture",
-      "reason": "[오늘 날씨] 출근길 &apos;쌀쌀&apos; 두툼한 외투 챙기세요…일교차 15도",
-      "series": [
-        64.32,
-        58.93,
-        38.51,
-        44.4,
-        100,
-        53.51,
-        43.8,
-        47.49,
-        53.83,
-        51.83,
-        28.69,
-        46.79,
-        43.38,
-        64.87
-      ],
-      "dates": [
-        "11/19",
-        "11/20",
-        "11/21",
-        "11/22",
-        "11/23",
-        "11/24",
-        "11/25",
-        "11/26",
-        "11/27",
-        "11/28",
-        "11/29",
-        "11/30",
-        "12/01",
-        "12/02"
-      ],
-      "deltaPct": 50,
-      "latest": 64.87,
-      "seriesLabel": "최근 14일",
-      "subKeywords": [
-        {
-          "keyword": "기상청 근황",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "기상청 프로필",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "기상청 나이",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "기상청 열애설",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "기상청 논란",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "기상청 사건",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "기상청 반응",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "기상청 정리",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "기상청 이유",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "기상청 뜻",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        }
-      ]
-    },
-    {
-      "keyword": "이민",
-      "category": "연예",
-      "catKey": "culture",
-      "reason": "美인구 236년 만에 처음으로 감소 전망…反이민 강경책에 이민자 급감",
-      "series": [
-        0.47,
-        0.4,
-        0.4,
-        0.31,
-        0.38,
-        0.34,
-        0.37,
-        0.39,
-        0.4,
-        0.42,
-        0.36,
-        0.3,
-        0.35,
-        0.51
-      ],
-      "dates": [
-        "11/19",
-        "11/20",
-        "11/21",
-        "11/22",
-        "11/23",
-        "11/24",
-        "11/25",
-        "11/26",
-        "11/27",
-        "11/28",
-        "11/29",
-        "11/30",
-        "12/01",
-        "12/02"
-      ],
-      "deltaPct": 46,
-      "latest": 0.51,
-      "seriesLabel": "최근 14일",
-      "subKeywords": [
-        {
-          "keyword": "이민 근황",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "이민 프로필",
-          "volume": "하",
-          "trend": "하락",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 -100%."
-        },
-        {
-          "keyword": "이민 나이",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "상",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "이민 열애설",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "상",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "이민 논란",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "상",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "이민 사건",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "상",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "이민 반응",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "상",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "이민 정리",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "상",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "이민 이유",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "상",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "이민 뜻",
-          "volume": "상",
-          "trend": "상승",
-          "competition": "상",
-          "reason": "검색 지수 100, 전일대비 +11%."
-        }
-      ]
-    },
-    {
-      "keyword": "백종원",
-      "category": "연예",
-      "catKey": "culture",
-      "reason": "피자 배달하던 백종원, 이번엔 미국서 피자 굽는다…현지 검증 거쳐 국내 출시",
-      "series": [
-        4.22,
-        3.19,
-        3.1,
-        3.09,
-        2.96,
-        3.12,
-        2.94,
-        2.88,
-        2.94,
-        2.58,
-        2.88,
-        2.77,
-        4.17,
-        5.27
-      ],
-      "dates": [
-        "11/19",
-        "11/20",
-        "11/21",
-        "11/22",
-        "11/23",
-        "11/24",
-        "11/25",
-        "11/26",
-        "11/27",
-        "11/28",
-        "11/29",
-        "11/30",
-        "12/01",
-        "12/02"
-      ],
-      "deltaPct": 26,
-      "latest": 5.27,
-      "seriesLabel": "최근 14일",
-      "subKeywords": [
-        {
-          "keyword": "백종원 근황",
-          "volume": "상",
-          "trend": "유지",
-          "competition": "중",
-          "reason": "검색 지수 54.41, 전일대비 +3%."
-        },
-        {
-          "keyword": "백종원 프로필",
-          "volume": "중",
-          "trend": "상승",
-          "competition": "중",
-          "reason": "검색 지수 10.34, 전일대비 +59%."
-        },
-        {
-          "keyword": "백종원 나이",
-          "volume": "중",
-          "trend": "유지",
-          "competition": "중",
-          "reason": "검색 지수 14.18, 전일대비 +0%."
-        },
-        {
-          "keyword": "백종원 열애설",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "백종원 논란",
-          "volume": "하",
-          "trend": "하락",
-          "competition": "중",
-          "reason": "검색 지수 5.36, 전일대비 -46%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "백종원 사건",
-          "volume": "하",
-          "trend": "유지",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "백종원 반응",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "백종원 정리",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "백종원 이유",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "백종원 뜻",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        }
-      ]
-    },
-    {
-      "keyword": "상급종합병원",
-      "category": "연예",
-      "catKey": "culture",
-      "reason": "의료질평가 13년 만에 전면 개편…상종은 중증, 종병은 지역거점으로",
-      "series": [
-        0.85,
-        0.91,
-        0.45,
         0.48,
-        0.96,
-        0.93,
-        1.05,
-        0.97,
-        1.01,
-        0.51,
-        0.51,
-        0.99,
-        0.97,
-        1.16
+        0.55,
+        0.55,
+        0.46,
+        0.53,
+        0.48,
+        0.42,
+        0.49,
+        0.5,
+        0.61,
+        0.44,
+        0.78,
+        0.69,
+        0.81
       ],
       "dates": [
-        "11/19",
         "11/20",
         "11/21",
         "11/22",
@@ -488,107 +35,107 @@
         "11/29",
         "11/30",
         "12/01",
-        "12/02"
+        "12/02",
+        "12/03"
       ],
-      "deltaPct": 20,
-      "latest": 1.16,
+      "deltaPct": 17,
+      "latest": 0.81,
       "seriesLabel": "최근 14일",
       "subKeywords": [
         {
-          "keyword": "상급종합병원 근황",
+          "keyword": "조윤희 근황",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "상급종합병원 프로필",
-          "volume": "하",
-          "trend": "신규",
+          "keyword": "조윤희 프로필",
+          "volume": "상",
+          "trend": "하락",
           "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%."
+          "reason": "검색 지수 6.36, 전일대비 -31%."
         },
         {
-          "keyword": "상급종합병원 나이",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "상급종합병원 열애설",
-          "volume": "하",
-          "trend": "신규",
+          "keyword": "조윤희 나이",
+          "volume": "상",
+          "trend": "상승",
           "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+          "reason": "검색 지수 3.82, 전일대비 +201%."
         },
         {
-          "keyword": "상급종합병원 논란",
+          "keyword": "조윤희 열애설",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "상급종합병원 사건",
+          "keyword": "조윤희 논란",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "상급종합병원 반응",
+          "keyword": "조윤희 사건",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "상급종합병원 정리",
+          "keyword": "조윤희 반응",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "상급종합병원 이유",
+          "keyword": "조윤희 정리",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "상급종합병원 뜻",
+          "keyword": "조윤희 이유",
           "volume": "하",
-          "trend": "유지",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "조윤희 뜻",
+          "volume": "하",
+          "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         }
       ]
     },
     {
-      "keyword": "프리미어리그",
+      "keyword": "아이 오닉 5",
       "category": "연예",
       "catKey": "culture",
-      "reason": "프리미어 리그 14라운드 경기 일정: 첼시 vs 리버풀, 맨체스터 유나이티드 vs 코벤트리 시티, 토트넘 vs 아스널",
+      "reason": "현대차 모셔널, 우버와 손잡고 &apos;자율주행 택시 격전지&apos; 라스베이거스에서 로보택시 운행",
       "series": [
-        6.95,
-        11.36,
-        33.9,
-        76.01,
-        59.93,
-        17.61,
-        12.06,
-        11.51,
-        15.74,
-        40.98,
-        100,
-        82.25,
-        20.16,
-        23.16
+        74.68,
+        73.95,
+        78.12,
+        85.53,
+        80.68,
+        87.47,
+        90.03,
+        83.47,
+        82.01,
+        81.36,
+        90.54,
+        86.93,
+        89.33,
+        100
       ],
       "dates": [
-        "11/19",
         "11/20",
         "11/21",
         "11/22",
@@ -601,107 +148,107 @@
         "11/29",
         "11/30",
         "12/01",
-        "12/02"
+        "12/02",
+        "12/03"
       ],
-      "deltaPct": 15,
-      "latest": 23.16,
+      "deltaPct": 12,
+      "latest": 100,
       "seriesLabel": "최근 14일",
       "subKeywords": [
         {
-          "keyword": "프리미어리그 근황",
+          "keyword": "아이 오닉 5 근황",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "프리미어리그 프로필",
+          "keyword": "아이 오닉 5 프로필",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "프리미어리그 나이",
+          "keyword": "아이 오닉 5 나이",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "프리미어리그 열애설",
+          "keyword": "아이 오닉 5 열애설",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "프리미어리그 논란",
+          "keyword": "아이 오닉 5 논란",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "프리미어리그 사건",
+          "keyword": "아이 오닉 5 사건",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "프리미어리그 반응",
+          "keyword": "아이 오닉 5 반응",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "프리미어리그 정리",
+          "keyword": "아이 오닉 5 정리",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "프리미어리그 이유",
+          "keyword": "아이 오닉 5 이유",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "프리미어리그 뜻",
+          "keyword": "아이 오닉 5 뜻",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         }
       ]
     },
     {
-      "keyword": "네팔",
+      "keyword": "xsmb",
       "category": "연예",
       "catKey": "culture",
-      "reason": "네팔 정부, 대홍수 실종자 3,915명 사망자로 판정…99일 만",
+      "reason": "XSMB 4/12 - Kết quả xổ số miền Bắc hôm nay 4/12/2026",
       "series": [
-        1.94,
-        1.5,
+        1.97,
         1.61,
-        1.65,
-        2.11,
-        1.42,
-        1.62,
-        1.6,
-        1.71,
-        1.76,
-        1.66,
-        1.49,
-        1.36,
-        1.44
+        1.63,
+        1.72,
+        1.75,
+        1.55,
+        2.56,
+        2.28,
+        1.8,
+        2,
+        2.25,
+        2.9,
+        2.39,
+        2.45
       ],
       "dates": [
-        "11/19",
         "11/20",
         "11/21",
         "11/22",
@@ -714,77 +261,78 @@
         "11/29",
         "11/30",
         "12/01",
-        "12/02"
+        "12/02",
+        "12/03"
       ],
-      "deltaPct": 6,
-      "latest": 1.44,
+      "deltaPct": 3,
+      "latest": 2.45,
       "seriesLabel": "최근 14일",
       "subKeywords": [
         {
-          "keyword": "네팔 근황",
-          "volume": "하",
-          "trend": "유지",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "네팔 프로필",
+          "keyword": "xsmb 근황",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "네팔 나이",
+          "keyword": "xsmb 프로필",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "네팔 열애설",
+          "keyword": "xsmb 나이",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "xsmb 열애설",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "네팔 논란",
+          "keyword": "xsmb 논란",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "네팔 사건",
+          "keyword": "xsmb 사건",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "네팔 반응",
+          "keyword": "xsmb 반응",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "네팔 정리",
+          "keyword": "xsmb 정리",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "네팔 이유",
+          "keyword": "xsmb 이유",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "네팔 뜻",
+          "keyword": "xsmb 뜻",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
@@ -793,123 +341,10 @@
       ]
     },
     {
-      "keyword": "대우건설",
+      "keyword": "south africa vs bangladesh",
       "category": "연예",
       "catKey": "culture",
-      "reason": "&quot;경험에 기술 전문인력까지&quot;… 대우건설의 &apos;30년&apos; 원전 저력",
-      "series": [
-        28.22,
-        25.15,
-        5.18,
-        4.1,
-        30.99,
-        32.39,
-        24.81,
-        25.63,
-        28.47,
-        5.33,
-        4.29,
-        32.78,
-        32.78,
-        32.88
-      ],
-      "dates": [
-        "11/19",
-        "11/20",
-        "11/21",
-        "11/22",
-        "11/23",
-        "11/24",
-        "11/25",
-        "11/26",
-        "11/27",
-        "11/28",
-        "11/29",
-        "11/30",
-        "12/01",
-        "12/02"
-      ],
-      "deltaPct": 0,
-      "latest": 32.88,
-      "seriesLabel": "최근 14일",
-      "subKeywords": [
-        {
-          "keyword": "대우건설 근황",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "대우건설 프로필",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "대우건설 나이",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "대우건설 열애설",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "대우건설 논란",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "대우건설 사건",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "대우건설 반응",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "대우건설 정리",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "대우건설 이유",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "대우건설 뜻",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        }
-      ]
-    },
-    {
-      "keyword": "취소소송",
-      "category": "연예",
-      "catKey": "culture",
-      "reason": "정유미 검사 ‘좌천성 인사’ 소송 항소심도 “인사 취소해야”",
+      "reason": "SA vs BAN 2026/27, SA vs BAN 2nd ODI Match Preview - Super South Africa look to continue hot streak",
       "series": [
         0,
         0,
@@ -927,7 +362,6 @@
         0
       ],
       "dates": [
-        "11/19",
         "11/20",
         "11/21",
         "11/22",
@@ -940,77 +374,78 @@
         "11/29",
         "11/30",
         "12/01",
-        "12/02"
+        "12/02",
+        "12/03"
       ],
       "deltaPct": 0,
       "latest": 0,
       "seriesLabel": "최근 14일",
       "subKeywords": [
         {
-          "keyword": "취소소송 근황",
+          "keyword": "south africa vs bangladesh 근황",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "취소소송 프로필",
+          "keyword": "south africa vs bangladesh 프로필",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "취소소송 나이",
+          "keyword": "south africa vs bangladesh 나이",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "취소소송 열애설",
+          "keyword": "south africa vs bangladesh 열애설",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "취소소송 논란",
+          "keyword": "south africa vs bangladesh 논란",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "취소소송 사건",
+          "keyword": "south africa vs bangladesh 사건",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "취소소송 반응",
+          "keyword": "south africa vs bangladesh 반응",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "취소소송 정리",
+          "keyword": "south africa vs bangladesh 정리",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "취소소송 이유",
+          "keyword": "south africa vs bangladesh 이유",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "취소소송 뜻",
+          "keyword": "south africa vs bangladesh 뜻",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
@@ -1019,28 +454,27 @@
       ]
     },
     {
-      "keyword": "mstr",
+      "keyword": "cuaca besok",
       "category": "연예",
       "catKey": "culture",
-      "reason": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company&apos;s purchase levels",
+      "reason": "BMKG: Waspada Hujan Lebat Disertai Petir di Jakarta Sore Ini, Mulai Pukul 15.35 WIB",
       "series": [
-        0.75,
-        0.76,
-        0.89,
-        0.23,
-        0.51,
-        0.59,
-        0.65,
-        0.51,
-        0.35,
-        0.3,
-        0.12,
-        0.43,
-        0.78,
-        0.58
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
       ],
       "dates": [
-        "11/19",
         "11/20",
         "11/21",
         "11/22",
@@ -1053,81 +487,647 @@
         "11/29",
         "11/30",
         "12/01",
-        "12/02"
+        "12/02",
+        "12/03"
       ],
-      "deltaPct": -26,
-      "latest": 0.58,
+      "deltaPct": 0,
+      "latest": 0,
       "seriesLabel": "최근 14일",
       "subKeywords": [
         {
-          "keyword": "mstr 근황",
+          "keyword": "cuaca besok 근황",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "mstr 프로필",
+          "keyword": "cuaca besok 프로필",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "mstr 나이",
+          "keyword": "cuaca besok 나이",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "cuaca besok 열애설",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "mstr 열애설",
+          "keyword": "cuaca besok 논란",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "mstr 논란",
+          "keyword": "cuaca besok 사건",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "mstr 사건",
+          "keyword": "cuaca besok 반응",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "mstr 반응",
+          "keyword": "cuaca besok 정리",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "mstr 정리",
+          "keyword": "cuaca besok 이유",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "mstr 이유",
+          "keyword": "cuaca besok 뜻",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        }
+      ]
+    },
+    {
+      "keyword": "weather tomorrow",
+      "category": "연예",
+      "catKey": "culture",
+      "reason": "Milwaukee weather: Afternoon and evening showers",
+      "series": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "dates": [
+        "11/20",
+        "11/21",
+        "11/22",
+        "11/23",
+        "11/24",
+        "11/25",
+        "11/26",
+        "11/27",
+        "11/28",
+        "11/29",
+        "11/30",
+        "12/01",
+        "12/02",
+        "12/03"
+      ],
+      "deltaPct": 0,
+      "latest": 0,
+      "seriesLabel": "최근 14일",
+      "subKeywords": [
+        {
+          "keyword": "weather tomorrow 근황",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "weather tomorrow 프로필",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "weather tomorrow 나이",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "weather tomorrow 열애설",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "mstr 뜻",
+          "keyword": "weather tomorrow 논란",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "weather tomorrow 사건",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "weather tomorrow 반응",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "weather tomorrow 정리",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "weather tomorrow 이유",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "weather tomorrow 뜻",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        }
+      ]
+    },
+    {
+      "keyword": "thời tiết ngày mai",
+      "category": "연예",
+      "catKey": "culture",
+      "reason": "Bản tin Dự báo thời tiết ngày 5/12/2026",
+      "series": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "dates": [
+        "11/20",
+        "11/21",
+        "11/22",
+        "11/23",
+        "11/24",
+        "11/25",
+        "11/26",
+        "11/27",
+        "11/28",
+        "11/29",
+        "11/30",
+        "12/01",
+        "12/02",
+        "12/03"
+      ],
+      "deltaPct": 0,
+      "latest": 0,
+      "seriesLabel": "최근 14일",
+      "subKeywords": [
+        {
+          "keyword": "thời tiết ngày mai 근황",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "thời tiết ngày mai 프로필",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "thời tiết ngày mai 나이",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "thời tiết ngày mai 열애설",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "thời tiết ngày mai 논란",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "thời tiết ngày mai 사건",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "thời tiết ngày mai 반응",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "thời tiết ngày mai 정리",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "thời tiết ngày mai 이유",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "thời tiết ngày mai 뜻",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        }
+      ]
+    },
+    {
+      "keyword": "погода завтра",
+      "category": "연예",
+      "catKey": "culture",
+      "reason": "Святой Николай принесет похолодание – синоптик",
+      "series": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "dates": [
+        "11/20",
+        "11/21",
+        "11/22",
+        "11/23",
+        "11/24",
+        "11/25",
+        "11/26",
+        "11/27",
+        "11/28",
+        "11/29",
+        "11/30",
+        "12/01",
+        "12/02",
+        "12/03"
+      ],
+      "deltaPct": 0,
+      "latest": 0,
+      "seriesLabel": "최근 14일",
+      "subKeywords": [
+        {
+          "keyword": "погода завтра 근황",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "погода завтра 프로필",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "погода завтра 나이",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "погода завтра 열애설",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "погода завтра 논란",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "погода завтра 사건",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "погода завтра 반응",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "погода завтра 정리",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "погода завтра 이유",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "погода завтра 뜻",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        }
+      ]
+    },
+    {
+      "keyword": "내일 날씨",
+      "category": "연예",
+      "catKey": "culture",
+      "reason": "주말 최고 120㎜ 이상 많은 비…내주 중반까지 &apos;겨울 장마&apos;",
+      "series": [
+        41.06,
+        27.83,
+        69.4,
+        72.09,
+        47.26,
+        39.59,
+        56.88,
+        59.27,
+        38.19,
+        39.59,
+        37.97,
+        38.14,
+        56.91,
+        49.63
+      ],
+      "dates": [
+        "11/20",
+        "11/21",
+        "11/22",
+        "11/23",
+        "11/24",
+        "11/25",
+        "11/26",
+        "11/27",
+        "11/28",
+        "11/29",
+        "11/30",
+        "12/01",
+        "12/02",
+        "12/03"
+      ],
+      "deltaPct": -13,
+      "latest": 49.63,
+      "seriesLabel": "최근 14일",
+      "subKeywords": [
+        {
+          "keyword": "내일 날씨 근황",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "중",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "내일 날씨 프로필",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "중",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "내일 날씨 나이",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "상",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "내일 날씨 열애설",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "중",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "내일 날씨 논란",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "중",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "내일 날씨 사건",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "중",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "내일 날씨 반응",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "중",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "내일 날씨 정리",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "중",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "내일 날씨 이유",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "중",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "내일 날씨 뜻",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "중",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        }
+      ]
+    },
+    {
+      "keyword": "김용건",
+      "category": "연예",
+      "catKey": "culture",
+      "reason": "&quot;동갑이라고 우기잖아&quot; 김용건, &apos;1살 연하&apos; 윤여정에 민증 헌납",
+      "series": [
+        1.63,
+        1.2,
+        1.03,
+        1.68,
+        1.49,
+        1.32,
+        1.32,
+        19.07,
+        23.42,
+        14.64,
+        6.46,
+        4.7,
+        8.2,
+        3.21
+      ],
+      "dates": [
+        "11/20",
+        "11/21",
+        "11/22",
+        "11/23",
+        "11/24",
+        "11/25",
+        "11/26",
+        "11/27",
+        "11/28",
+        "11/29",
+        "11/30",
+        "12/01",
+        "12/02",
+        "12/03"
+      ],
+      "deltaPct": -61,
+      "latest": 3.21,
+      "seriesLabel": "최근 14일",
+      "subKeywords": [
+        {
+          "keyword": "김용건 근황",
+          "volume": "하",
+          "trend": "유지",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "김용건 프로필",
+          "volume": "중",
+          "trend": "하락",
+          "competition": "하",
+          "reason": "검색 지수 2.94, 전일대비 -65%."
+        },
+        {
+          "keyword": "김용건 나이",
           "volume": "상",
-          "trend": "상승",
-          "competition": "하",
-          "reason": "검색 지수 50, 전일대비 +100%."
+          "trend": "하락",
+          "competition": "중",
+          "reason": "검색 지수 10.52, 전일대비 -69%."
+        },
+        {
+          "keyword": "김용건 열애설",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "중",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "김용건 논란",
+          "volume": "하",
+          "trend": "유지",
+          "competition": "중",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "김용건 사건",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "중",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "김용건 반응",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "중",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "김용건 정리",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "중",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "김용건 이유",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "중",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "김용건 뜻",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "중",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         }
       ]
     }
