@@ -1,933 +1,28 @@
 {
-  "generatedAt": "2026-12-09(수) 18:44 KST",
+  "generatedAt": "2026-12-10(목) 22:03 KST",
   "items": [
     {
-      "keyword": "내 새끼의 연애",
+      "keyword": "5월 5일",
       "category": "연예",
       "catKey": "culture",
-      "reason": "이재시 어쩌나…이승훈에게만 세 여자 몰렸다 (내새끼의연애3)",
+      "reason": "일루미네이션 애니 &apos;낫 얼론&apos; 내년 5월5일에 본다",
       "series": [
-        76.93,
-        62.35,
-        29.95,
-        24.8,
-        23.73,
-        19.03,
-        28.64,
-        100,
-        64.85,
-        27.89,
-        26.68,
-        18.8,
-        15.05,
-        30.61
-      ],
-      "dates": [
-        "11/25",
-        "11/26",
-        "11/27",
-        "11/28",
-        "11/29",
-        "11/30",
-        "12/01",
-        "12/02",
-        "12/03",
-        "12/04",
-        "12/05",
-        "12/06",
-        "12/07",
-        "12/08"
-      ],
-      "deltaPct": 103,
-      "latest": 30.61,
-      "seriesLabel": "최근 14일",
-      "subKeywords": [
-        {
-          "keyword": "내 새끼의 연애 근황",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "내 새끼의 연애 프로필",
-          "volume": "하",
-          "trend": "유지",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "내 새끼의 연애 나이",
-          "volume": "하",
-          "trend": "유지",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "내 새끼의 연애 열애설",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "내 새끼의 연애 논란",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "내 새끼의 연애 사건",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "내 새끼의 연애 반응",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "내 새끼의 연애 정리",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "내 새끼의 연애 이유",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "내 새끼의 연애 뜻",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        }
-      ]
-    },
-    {
-      "keyword": "롤 패치노트",
-      "category": "연예",
-      "catKey": "culture",
-      "reason": "리그 오브 레전드 26.24 패치 노트",
-      "series": [
-        0.7,
-        0.65,
-        0.54,
-        0.49,
-        0.41,
-        0.54,
-        0.82,
-        1.52,
-        0.84,
-        0.64,
-        0.49,
-        0.3,
-        0.51,
-        0.67
-      ],
-      "dates": [
-        "11/25",
-        "11/26",
-        "11/27",
-        "11/28",
-        "11/29",
-        "11/30",
-        "12/01",
-        "12/02",
-        "12/03",
-        "12/04",
-        "12/05",
-        "12/06",
-        "12/07",
-        "12/08"
-      ],
-      "deltaPct": 31,
-      "latest": 0.67,
-      "seriesLabel": "최근 14일",
-      "subKeywords": [
-        {
-          "keyword": "롤 패치노트 근황",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "롤 패치노트 프로필",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "롤 패치노트 나이",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "롤 패치노트 열애설",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "롤 패치노트 논란",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "롤 패치노트 사건",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "롤 패치노트 반응",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "롤 패치노트 정리",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "롤 패치노트 이유",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "롤 패치노트 뜻",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        }
-      ]
-    },
-    {
-      "keyword": "신구",
-      "category": "연예",
-      "catKey": "culture",
-      "reason": "[영상]90세 신구, 느린 걸음에 떨리는 손…&quot;마음 아파&quot; 누리꾼 반응",
-      "series": [
-        6.88,
-        6.51,
-        12.58,
-        16.15,
-        13.3,
-        7.63,
-        7.42,
-        14.3,
-        11.03,
-        16.8,
-        18.72,
-        31.51,
-        22.38,
-        26.31
-      ],
-      "dates": [
-        "11/25",
-        "11/26",
-        "11/27",
-        "11/28",
-        "11/29",
-        "11/30",
-        "12/01",
-        "12/02",
-        "12/03",
-        "12/04",
-        "12/05",
-        "12/06",
-        "12/07",
-        "12/08"
-      ],
-      "deltaPct": 18,
-      "latest": 26.31,
-      "seriesLabel": "최근 14일",
-      "subKeywords": [
-        {
-          "keyword": "신구 근황",
-          "volume": "중",
-          "trend": "유지",
-          "competition": "하",
-          "reason": "검색 지수 23.25, 전일대비 +1%."
-        },
-        {
-          "keyword": "신구 프로필",
-          "volume": "중",
-          "trend": "하락",
-          "competition": "하",
-          "reason": "검색 지수 33.04, 전일대비 -13%."
-        },
-        {
-          "keyword": "신구 나이",
-          "volume": "상",
-          "trend": "상승",
-          "competition": "중",
-          "reason": "검색 지수 78.51, 전일대비 +60%."
-        },
-        {
-          "keyword": "신구 열애설",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "신구 논란",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "신구 사건",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "신구 반응",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "신구 정리",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "신구 이유",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "신구 뜻",
-          "volume": "하",
-          "trend": "하락",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 -100%. (참고값, 개별 검증 전)"
-        }
-      ]
-    },
-    {
-      "keyword": "퇴직금",
-      "category": "연예",
-      "catKey": "culture",
-      "reason": "퇴직금 2억으로 카페 창업한 대기업 출신 50대 사장님의 첫 좌절",
-      "series": [
-        4.15,
-        3.9,
-        3.66,
-        2.32,
-        2.12,
-        4.36,
-        4.87,
-        4.25,
-        3.79,
-        3.55,
-        2.14,
-        2.14,
-        3.9,
-        4.15
-      ],
-      "dates": [
-        "11/25",
-        "11/26",
-        "11/27",
-        "11/28",
-        "11/29",
-        "11/30",
-        "12/01",
-        "12/02",
-        "12/03",
-        "12/04",
-        "12/05",
-        "12/06",
-        "12/07",
-        "12/08"
-      ],
-      "deltaPct": 6,
-      "latest": 4.15,
-      "seriesLabel": "최근 14일",
-      "subKeywords": [
-        {
-          "keyword": "퇴직금 근황",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "퇴직금 프로필",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "퇴직금 나이",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "상",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "퇴직금 열애설",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "퇴직금 논란",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "퇴직금 사건",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "퇴직금 반응",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "퇴직금 정리",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "퇴직금 이유",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "퇴직금 뜻",
-          "volume": "하",
-          "trend": "유지",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        }
-      ]
-    },
-    {
-      "keyword": "기대수명",
-      "category": "연예",
-      "catKey": "culture",
-      "reason": "한국인 기대수명 84세로 &apos;역대 최고&apos; 기록‥여성 기대수명 OECD 2위",
-      "series": [
-        0.63,
-        0.58,
-        0.57,
-        0.25,
-        0.31,
-        0.49,
-        0.49,
-        0.65,
-        0.41,
-        0.53,
-        0.26,
-        0.43,
-        0.48,
-        0.5
-      ],
-      "dates": [
-        "11/25",
-        "11/26",
-        "11/27",
-        "11/28",
-        "11/29",
-        "11/30",
-        "12/01",
-        "12/02",
-        "12/03",
-        "12/04",
-        "12/05",
-        "12/06",
-        "12/07",
-        "12/08"
-      ],
-      "deltaPct": 4,
-      "latest": 0.5,
-      "seriesLabel": "최근 14일",
-      "subKeywords": [
-        {
-          "keyword": "기대수명 근황",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "기대수명 프로필",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "기대수명 나이",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "상",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "기대수명 열애설",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "상",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "기대수명 논란",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "상",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "기대수명 사건",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "상",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "기대수명 반응",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "상",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "기대수명 정리",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "상",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "기대수명 이유",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "상",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "기대수명 뜻",
-          "volume": "상",
-          "trend": "하락",
-          "competition": "상",
-          "reason": "검색 지수 72.22, 전일대비 -13%."
-        }
-      ]
-    },
-    {
-      "keyword": "닝닝",
-      "category": "연예",
-      "catKey": "culture",
-      "reason": "트럼프, ‘뉴욕 중국인 폭행 사망’ 12살 가해자에 “짐승... 더 큰 대가 치러야”",
-      "series": [
-        6.29,
-        6.23,
-        6.62,
-        8.07,
-        13.26,
-        14.08,
-        13.39,
-        11.96,
-        9.77,
-        12.54,
-        13.62,
-        13.3,
-        11.83,
-        11.42
-      ],
-      "dates": [
-        "11/25",
-        "11/26",
-        "11/27",
-        "11/28",
-        "11/29",
-        "11/30",
-        "12/01",
-        "12/02",
-        "12/03",
-        "12/04",
-        "12/05",
-        "12/06",
-        "12/07",
-        "12/08"
-      ],
-      "deltaPct": -3,
-      "latest": 11.42,
-      "seriesLabel": "최근 14일",
-      "subKeywords": [
-        {
-          "keyword": "닝닝 근황",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "닝닝 프로필",
-          "volume": "하",
-          "trend": "유지",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "닝닝 나이",
-          "volume": "상",
-          "trend": "하락",
-          "competition": "하",
-          "reason": "검색 지수 65.71, 전일대비 -12%."
-        },
-        {
-          "keyword": "닝닝 열애설",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "닝닝 논란",
-          "volume": "하",
-          "trend": "유지",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "닝닝 사건",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "닝닝 반응",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "닝닝 정리",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "닝닝 이유",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "닝닝 뜻",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        }
-      ]
-    },
-    {
-      "keyword": "대한민국",
-      "category": "연예",
-      "catKey": "culture",
-      "reason": "대한민국, 연간 출입국자 사상 최초 1억 명 돌파!",
-      "series": [
-        8.63,
-        8.56,
-        7.76,
-        9.02,
-        10.08,
-        9.5,
-        9.87,
-        9.15,
-        8.64,
-        8.5,
-        9.17,
-        9.3,
-        8.97,
-        8.61
-      ],
-      "dates": [
-        "11/25",
-        "11/26",
-        "11/27",
-        "11/28",
-        "11/29",
-        "11/30",
-        "12/01",
-        "12/02",
-        "12/03",
-        "12/04",
-        "12/05",
-        "12/06",
-        "12/07",
-        "12/08"
-      ],
-      "deltaPct": -4,
-      "latest": 8.61,
-      "seriesLabel": "최근 14일",
-      "subKeywords": [
-        {
-          "keyword": "대한민국 근황",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "상",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "대한민국 프로필",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "상",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "대한민국 나이",
-          "volume": "하",
-          "trend": "하락",
-          "competition": "상",
-          "reason": "검색 지수 0, 전일대비 -100%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "대한민국 열애설",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "상",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "대한민국 논란",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "상",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "대한민국 사건",
-          "volume": "하",
-          "trend": "유지",
-          "competition": "상",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "대한민국 반응",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "상",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "대한민국 정리",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "상",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "대한민국 이유",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "상",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "대한민국 뜻",
-          "volume": "상",
-          "trend": "상승",
-          "competition": "상",
-          "reason": "검색 지수 24.62, 전일대비 +39%."
-        }
-      ]
-    },
-    {
-      "keyword": "압수수색",
-      "category": "연예",
-      "catKey": "culture",
-      "reason": "경찰, 공소청 수사관 압수수색…피의자에게서 금품 받은 혐의",
-      "series": [
-        0.68,
-        1.49,
-        2.34,
-        0.46,
-        0.36,
-        0.67,
-        0.61,
-        1.07,
-        0.71,
-        0.84,
-        0.17,
-        0.32,
-        0.73,
-        0.68
-      ],
-      "dates": [
-        "11/25",
-        "11/26",
-        "11/27",
-        "11/28",
-        "11/29",
-        "11/30",
-        "12/01",
-        "12/02",
-        "12/03",
-        "12/04",
-        "12/05",
-        "12/06",
-        "12/07",
-        "12/08"
-      ],
-      "deltaPct": -7,
-      "latest": 0.68,
-      "seriesLabel": "최근 14일",
-      "subKeywords": [
-        {
-          "keyword": "압수수색 근황",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "압수수색 프로필",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "압수수색 나이",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "압수수색 열애설",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "압수수색 논란",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "압수수색 사건",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "압수수색 반응",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "압수수색 정리",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "압수수색 이유",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "압수수색 뜻",
-          "volume": "상",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 62.5, 전일대비 +100%."
-        }
-      ]
-    },
-    {
-      "keyword": "매파",
-      "category": "연예",
-      "catKey": "culture",
-      "reason": "트럼프, 금리 인상 앞둔 연준 겨냥…&quot;미국, 세계 최저 금리 돼야&quot;",
-      "series": [
-        0.22,
-        0.52,
-        0.51,
+        0.09,
         0.28,
         0.26,
-        0.4,
-        0.31,
+        0.33,
+        0.26,
+        0.29,
         0.38,
-        0.2,
-        0.25,
-        0.08,
-        0.13,
-        0.48,
-        0.44
+        0.38,
+        0.34,
+        0.29,
+        0.19,
+        0.12,
+        0.15,
+        0.28
       ],
       "dates": [
-        "11/25",
         "11/26",
         "11/27",
         "11/28",
@@ -940,107 +35,107 @@
         "12/05",
         "12/06",
         "12/07",
-        "12/08"
+        "12/08",
+        "12/09"
       ],
-      "deltaPct": -8,
-      "latest": 0.44,
+      "deltaPct": 87,
+      "latest": 0.28,
       "seriesLabel": "최근 14일",
       "subKeywords": [
         {
-          "keyword": "매파 근황",
+          "keyword": "5월 5일 근황",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "매파 프로필",
+          "keyword": "5월 5일 프로필",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "매파 나이",
+          "keyword": "5월 5일 나이",
           "volume": "하",
           "trend": "신규",
           "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+          "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "매파 열애설",
+          "keyword": "5월 5일 열애설",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "매파 논란",
+          "keyword": "5월 5일 논란",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "매파 사건",
+          "keyword": "5월 5일 사건",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "매파 반응",
+          "keyword": "5월 5일 반응",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "매파 정리",
+          "keyword": "5월 5일 정리",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "매파 이유",
+          "keyword": "5월 5일 이유",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "매파 뜻",
-          "volume": "상",
-          "trend": "상승",
-          "competition": "중",
-          "reason": "검색 지수 55.64, 전일대비 +7%."
+          "keyword": "5월 5일 뜻",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         }
       ]
     },
     {
-      "keyword": "젠슨 황 스캔들",
+      "keyword": "비니 시우스 주니오르",
       "category": "연예",
       "catKey": "culture",
-      "reason": "엔비디아, 5거래일째 내리막…AI 반도체 투자심리 위축",
+      "reason": "&apos;이럴 수가&apos; 레알 마드리드, 재계약 4개월 만에 비니시우스 방출 결단…&quot;1900억 제안 시 이적 허용&quot;",
       "series": [
-        0.99,
-        0.7,
-        0.55,
-        0.54,
-        0.6,
-        0.49,
-        0.55,
-        0.57,
-        3.57,
-        0.63,
-        0.77,
-        0.79,
-        0.74,
-        0.62
+        2.16,
+        1.55,
+        1.81,
+        2.09,
+        1.03,
+        0.94,
+        0.82,
+        2.21,
+        1.24,
+        2.14,
+        1.64,
+        1.6,
+        1.83,
+        3.17
       ],
       "dates": [
-        "11/25",
         "11/26",
         "11/27",
         "11/28",
@@ -1053,80 +148,985 @@
         "12/05",
         "12/06",
         "12/07",
-        "12/08"
+        "12/08",
+        "12/09"
       ],
-      "deltaPct": -16,
-      "latest": 0.62,
+      "deltaPct": 73,
+      "latest": 3.17,
       "seriesLabel": "최근 14일",
       "subKeywords": [
         {
-          "keyword": "젠슨 황 스캔들 근황",
+          "keyword": "비니 시우스 주니오르 근황",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "젠슨 황 스캔들 프로필",
+          "keyword": "비니 시우스 주니오르 프로필",
+          "volume": "하",
+          "trend": "유지",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "비니 시우스 주니오르 나이",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "젠슨 황 스캔들 나이",
+          "keyword": "비니 시우스 주니오르 열애설",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "비니 시우스 주니오르 논란",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "비니 시우스 주니오르 사건",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "비니 시우스 주니오르 반응",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "비니 시우스 주니오르 정리",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "비니 시우스 주니오르 이유",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "비니 시우스 주니오르 뜻",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        }
+      ]
+    },
+    {
+      "keyword": "a24",
+      "category": "연예",
+      "catKey": "culture",
+      "reason": "Josh Safdie on Producing Slate, Including Kyle Edward Ball’s ‘The Land of Nod’: ‘This Is Like No Horror Film Ever Made’",
+      "series": [
+        1.98,
+        2.22,
+        2.7,
+        2.51,
+        2.06,
+        2.1,
+        2.32,
+        1.75,
+        2.15,
+        2.42,
+        1.99,
+        2.37,
+        2.06,
+        3.47
+      ],
+      "dates": [
+        "11/26",
+        "11/27",
+        "11/28",
+        "11/29",
+        "11/30",
+        "12/01",
+        "12/02",
+        "12/03",
+        "12/04",
+        "12/05",
+        "12/06",
+        "12/07",
+        "12/08",
+        "12/09"
+      ],
+      "deltaPct": 68,
+      "latest": 3.47,
+      "seriesLabel": "최근 14일",
+      "subKeywords": [
+        {
+          "keyword": "a24 근황",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "a24 프로필",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "a24 나이",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "a24 열애설",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "a24 논란",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "a24 사건",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "a24 반응",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "a24 정리",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "a24 이유",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "a24 뜻",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        }
+      ]
+    },
+    {
+      "keyword": "신동",
+      "category": "연예",
+      "catKey": "culture",
+      "reason": "슈주 신동, 테슬라 불법개조 소개 논란…&quot;법적 기준 몰라&quot; 사과",
+      "series": [
+        29.34,
+        32.7,
+        42.51,
+        30.54,
+        25.68,
+        19.15,
+        23.05,
+        24.6,
+        54.01,
+        100,
+        40,
+        36.01,
+        36.1,
+        50.82
+      ],
+      "dates": [
+        "11/26",
+        "11/27",
+        "11/28",
+        "11/29",
+        "11/30",
+        "12/01",
+        "12/02",
+        "12/03",
+        "12/04",
+        "12/05",
+        "12/06",
+        "12/07",
+        "12/08",
+        "12/09"
+      ],
+      "deltaPct": 41,
+      "latest": 50.82,
+      "seriesLabel": "최근 14일",
+      "subKeywords": [
+        {
+          "keyword": "신동 근황",
+          "volume": "하",
+          "trend": "상승",
+          "competition": "중",
+          "reason": "검색 지수 2.71, 전일대비 +261%."
+        },
+        {
+          "keyword": "신동 프로필",
+          "volume": "하",
+          "trend": "유지",
+          "competition": "중",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "신동 나이",
+          "volume": "중",
+          "trend": "상승",
+          "competition": "중",
+          "reason": "검색 지수 29.52, 전일대비 +43%."
+        },
+        {
+          "keyword": "신동 열애설",
           "volume": "하",
           "trend": "신규",
           "competition": "중",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "젠슨 황 스캔들 열애설",
+          "keyword": "신동 논란",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "중",
+          "reason": "검색 지수 0.9, 전일대비 +100%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "신동 사건",
           "volume": "하",
           "trend": "신규",
           "competition": "중",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "젠슨 황 스캔들 논란",
+          "keyword": "신동 반응",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "중",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "신동 정리",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "중",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "신동 이유",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "중",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "신동 뜻",
+          "volume": "상",
+          "trend": "상승",
+          "competition": "중",
+          "reason": "검색 지수 64.52, 전일대비 +11%."
+        }
+      ]
+    },
+    {
+      "keyword": "류현진",
+      "category": "연예",
+      "catKey": "culture",
+      "reason": "이서진 지각 사태…류현진 “프로 세계에선 상상 불가” (비서진)",
+      "series": [
+        26.53,
+        23.03,
+        22.51,
+        21.7,
+        20.4,
+        21.34,
+        22.22,
+        48.29,
+        49.87,
+        61.56,
+        100,
+        51.28,
+        34.79,
+        35.61
+      ],
+      "dates": [
+        "11/26",
+        "11/27",
+        "11/28",
+        "11/29",
+        "11/30",
+        "12/01",
+        "12/02",
+        "12/03",
+        "12/04",
+        "12/05",
+        "12/06",
+        "12/07",
+        "12/08",
+        "12/09"
+      ],
+      "deltaPct": 2,
+      "latest": 35.61,
+      "seriesLabel": "최근 14일",
+      "subKeywords": [
+        {
+          "keyword": "류현진 근황",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "류현진 프로필",
+          "volume": "상",
+          "trend": "상승",
+          "competition": "하",
+          "reason": "검색 지수 46.85, 전일대비 +14%."
+        },
+        {
+          "keyword": "류현진 나이",
+          "volume": "상",
+          "trend": "상승",
+          "competition": "중",
+          "reason": "검색 지수 23.87, 전일대비 +8%."
+        },
+        {
+          "keyword": "류현진 열애설",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "류현진 논란",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "류현진 사건",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "류현진 반응",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "류현진 정리",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "류현진 이유",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "류현진 뜻",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        }
+      ]
+    },
+    {
+      "keyword": "xsmb",
+      "category": "연예",
+      "catKey": "culture",
+      "reason": "trực tiếp kết quả xổ số 30 ngày",
+      "series": [
+        2.14,
+        1.9,
+        1.5,
+        1.67,
+        1.88,
+        2.42,
+        2,
+        2.04,
+        2.18,
+        2.46,
+        2.09,
+        2.51,
+        2.18,
+        2.16
+      ],
+      "dates": [
+        "11/26",
+        "11/27",
+        "11/28",
+        "11/29",
+        "11/30",
+        "12/01",
+        "12/02",
+        "12/03",
+        "12/04",
+        "12/05",
+        "12/06",
+        "12/07",
+        "12/08",
+        "12/09"
+      ],
+      "deltaPct": -1,
+      "latest": 2.16,
+      "seriesLabel": "최근 14일",
+      "subKeywords": [
+        {
+          "keyword": "xsmb 근황",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "xsmb 프로필",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "xsmb 나이",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "xsmb 열애설",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "xsmb 논란",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "xsmb 사건",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "xsmb 반응",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "xsmb 정리",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "xsmb 이유",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "xsmb 뜻",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        }
+      ]
+    },
+    {
+      "keyword": "슈화",
+      "category": "연예",
+      "catKey": "culture",
+      "reason": "[스경X이슈] 아이들 슈화, 겨드랑이 체모 합성 사진에 분노…“거지 같은 인생 재밌어졌나”",
+      "series": [
+        6.92,
+        6.29,
+        6.48,
+        5.82,
+        4.95,
+        5.26,
+        11.46,
+        18.5,
+        24.48,
+        9.37,
+        7.07,
+        5.19,
+        5.63,
+        5.16
+      ],
+      "dates": [
+        "11/26",
+        "11/27",
+        "11/28",
+        "11/29",
+        "11/30",
+        "12/01",
+        "12/02",
+        "12/03",
+        "12/04",
+        "12/05",
+        "12/06",
+        "12/07",
+        "12/08",
+        "12/09"
+      ],
+      "deltaPct": -8,
+      "latest": 5.16,
+      "seriesLabel": "최근 14일",
+      "subKeywords": [
+        {
+          "keyword": "슈화 근황",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "슈화 프로필",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "슈화 나이",
+          "volume": "하",
+          "trend": "유지",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "슈화 열애설",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "슈화 논란",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "슈화 사건",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "슈화 반응",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "슈화 정리",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "슈화 이유",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "슈화 뜻",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        }
+      ]
+    },
+    {
+      "keyword": "디에이치 반포124",
+      "category": "연예",
+      "catKey": "culture",
+      "reason": "반포124 분양가 3.3㎡당 9,768만 원, 84㎡ 약 33.4억 (이 와중에 래미안원베일리 84㎡ 66.90억 — 서초는 17주 연속 하락",
+      "series": [
+        23.47,
+        29.63,
+        17.82,
+        17.15,
+        21.89,
+        27.12,
+        29.2,
+        29.7,
+        78.74,
+        44.73,
+        34.14,
+        50.28,
+        38.31,
+        23.49
+      ],
+      "dates": [
+        "11/26",
+        "11/27",
+        "11/28",
+        "11/29",
+        "11/30",
+        "12/01",
+        "12/02",
+        "12/03",
+        "12/04",
+        "12/05",
+        "12/06",
+        "12/07",
+        "12/08",
+        "12/09"
+      ],
+      "deltaPct": -39,
+      "latest": 23.49,
+      "seriesLabel": "최근 14일",
+      "subKeywords": [
+        {
+          "keyword": "디에이치 반포124 근황",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "디에이치 반포124 프로필",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "디에이치 반포124 나이",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "디에이치 반포124 열애설",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "디에이치 반포124 논란",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "디에이치 반포124 사건",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "디에이치 반포124 반응",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "디에이치 반포124 정리",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "디에이치 반포124 이유",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "디에이치 반포124 뜻",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        }
+      ]
+    },
+    {
+      "keyword": "케이시 델라 로사",
+      "category": "연예",
+      "catKey": "culture",
+      "reason": "Google 실시간 트렌드 상위 키워드 (트래픽 100+).",
+      "series": [
+        0,
+        0.16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.12,
+        0,
+        0.26,
+        0.96,
+        2.93,
+        1.15,
+        0.7
+      ],
+      "dates": [
+        "11/26",
+        "11/27",
+        "11/28",
+        "11/29",
+        "11/30",
+        "12/01",
+        "12/02",
+        "12/03",
+        "12/04",
+        "12/05",
+        "12/06",
+        "12/07",
+        "12/08",
+        "12/09"
+      ],
+      "deltaPct": -39,
+      "latest": 0.7,
+      "seriesLabel": "최근 14일",
+      "subKeywords": [
+        {
+          "keyword": "케이시 델라 로사 근황",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "케이시 델라 로사 프로필",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "케이시 델라 로사 나이",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "케이시 델라 로사 열애설",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "케이시 델라 로사 논란",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "케이시 델라 로사 사건",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "케이시 델라 로사 반응",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "케이시 델라 로사 정리",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "케이시 델라 로사 이유",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "케이시 델라 로사 뜻",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        }
+      ]
+    },
+    {
+      "keyword": "김미애",
+      "category": "연예",
+      "catKey": "culture",
+      "reason": "의장실 앞 드러누운 국힘‥표결하자 &quot;역사의 죄인!&quot; 고성",
+      "series": [
+        3.04,
+        3.1,
+        1.72,
+        1.32,
+        2.12,
+        2.58,
+        2.34,
+        2.3,
+        3.46,
+        2.1,
+        1.72,
+        2.29,
+        18.78,
+        8.87
+      ],
+      "dates": [
+        "11/26",
+        "11/27",
+        "11/28",
+        "11/29",
+        "11/30",
+        "12/01",
+        "12/02",
+        "12/03",
+        "12/04",
+        "12/05",
+        "12/06",
+        "12/07",
+        "12/08",
+        "12/09"
+      ],
+      "deltaPct": -53,
+      "latest": 8.87,
+      "seriesLabel": "최근 14일",
+      "subKeywords": [
+        {
+          "keyword": "김미애 근황",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "김미애 프로필",
           "volume": "상",
           "trend": "하락",
-          "competition": "중",
-          "reason": "검색 지수 22, 전일대비 -15%."
+          "competition": "하",
+          "reason": "검색 지수 38.63, 전일대비 -61%."
         },
         {
-          "keyword": "젠슨 황 스캔들 사건",
+          "keyword": "김미애 나이",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "김미애 열애설",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "젠슨 황 스캔들 반응",
+          "keyword": "김미애 논란",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "젠슨 황 스캔들 정리",
+          "keyword": "김미애 사건",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "젠슨 황 스캔들 이유",
+          "keyword": "김미애 반응",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "젠슨 황 스캔들 뜻",
+          "keyword": "김미애 정리",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "김미애 이유",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "김미애 뜻",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         }
       ]
