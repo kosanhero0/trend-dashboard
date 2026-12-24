@@ -1,252 +1,26 @@
 {
-  "generatedAt": "2026-12-24(목) 13:56 KST",
+  "generatedAt": "2026-12-24(목) 21:08 KST",
   "items": [
     {
-      "keyword": "강성형",
+      "keyword": "농업협동조합",
       "category": "연예",
       "catKey": "culture",
-      "reason": "‘조던 30점’ 현대건설, IBK기업은행 3-1 제압…2연패 탈출·4위 도약",
+      "reason": "농협·수협 등 지방 이전 공동 대응…예보도 반발(종합2보)",
       "series": [
-        0.56,
-        0.24,
-        0.27,
-        1.77,
-        0.76,
-        0.51,
-        0.49,
-        0.17,
-        0.42,
-        0.24,
-        0.31,
-        0.09,
-        0.05,
-        0.32
-      ],
-      "dates": [
-        "12/10",
-        "12/11",
-        "12/12",
-        "12/13",
-        "12/14",
-        "12/15",
-        "12/16",
-        "12/17",
-        "12/18",
-        "12/19",
-        "12/20",
-        "12/21",
-        "12/22",
-        "12/23"
-      ],
-      "deltaPct": 540,
-      "latest": 0.32,
-      "seriesLabel": "최근 14일",
-      "subKeywords": [
-        {
-          "keyword": "강성형 근황",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "강성형 프로필",
-          "volume": "상",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 4.64, 전일대비 +100%."
-        },
-        {
-          "keyword": "강성형 나이",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "강성형 열애설",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "강성형 논란",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "강성형 사건",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "강성형 반응",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "강성형 정리",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "강성형 이유",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "강성형 뜻",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        }
-      ]
-    },
-    {
-      "keyword": "kgm 렉스턴",
-      "category": "연예",
-      "catKey": "culture",
-      "reason": "KGM, 렉스턴 PHEV 4390만원 승부수…&quot;글로벌 8만대 도전&quot;",
-      "series": [
-        0.78,
-        0.64,
-        0.56,
-        0.55,
-        0.63,
-        0.72,
-        0.68,
-        0.54,
-        0.47,
-        0.58,
-        0.46,
-        0.55,
-        0.62,
-        2.01
-      ],
-      "dates": [
-        "12/10",
-        "12/11",
-        "12/12",
-        "12/13",
-        "12/14",
-        "12/15",
-        "12/16",
-        "12/17",
-        "12/18",
-        "12/19",
-        "12/20",
-        "12/21",
-        "12/22",
-        "12/23"
-      ],
-      "deltaPct": 224,
-      "latest": 2.01,
-      "seriesLabel": "최근 14일",
-      "subKeywords": [
-        {
-          "keyword": "kgm 렉스턴 근황",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "kgm 렉스턴 프로필",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "kgm 렉스턴 나이",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "kgm 렉스턴 열애설",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "kgm 렉스턴 논란",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "kgm 렉스턴 사건",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "kgm 렉스턴 반응",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "kgm 렉스턴 정리",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "kgm 렉스턴 이유",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "kgm 렉스턴 뜻",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        }
-      ]
-    },
-    {
-      "keyword": "박영수",
-      "category": "연예",
-      "catKey": "culture",
-      "reason": "&apos;가짜 수산업자 금품수수&apos; 박영수 전 특검 벌금 1천만 원 확정",
-      "series": [
-        0.11,
-        0.12,
-        0.07,
-        0.07,
-        0.1,
-        0.09,
-        0.07,
-        0.08,
-        0.09,
-        0.1,
-        0.09,
-        0.08,
         0.06,
-        0.08
+        0.04,
+        0,
+        0,
+        0.08,
+        0.07,
+        0.04,
+        0.07,
+        0.05,
+        0.02,
+        0.01,
+        0.06,
+        0.06,
+        0.21
       ],
       "dates": [
         "12/10",
@@ -264,75 +38,75 @@
         "12/22",
         "12/23"
       ],
-      "deltaPct": 33,
-      "latest": 0.08,
+      "deltaPct": 250,
+      "latest": 0.21,
       "seriesLabel": "최근 14일",
       "subKeywords": [
         {
-          "keyword": "박영수 근황",
+          "keyword": "농업협동조합 근황",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "박영수 프로필",
-          "volume": "하",
-          "trend": "하락",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 -100%."
-        },
-        {
-          "keyword": "박영수 나이",
+          "keyword": "농업협동조합 프로필",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "박영수 열애설",
+          "keyword": "농업협동조합 나이",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "농업협동조합 열애설",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "박영수 논란",
+          "keyword": "농업협동조합 논란",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "박영수 사건",
+          "keyword": "농업협동조합 사건",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "박영수 반응",
+          "keyword": "농업협동조합 반응",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "박영수 정리",
+          "keyword": "농업협동조합 정리",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "박영수 이유",
+          "keyword": "농업협동조합 이유",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "박영수 뜻",
+          "keyword": "농업협동조합 뜻",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
@@ -341,25 +115,25 @@
       ]
     },
     {
-      "keyword": "대구 fc",
+      "keyword": "santa tracker",
       "category": "연예",
       "catKey": "culture",
-      "reason": "&apos;K리그1 승격&apos; 대구, 센터백 김강산과 2029년까지 재계약",
+      "reason": "Where in the world is Jolly Saint Nick? A joint military operation in Colorado can tell you",
       "series": [
-        4.13,
-        3.26,
-        5.31,
-        3.64,
-        3.39,
-        3.02,
-        2.45,
-        2.72,
-        2.2,
-        1.76,
-        1.82,
-        1.9,
-        1.82,
-        2.15
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0.25,
+        0,
+        0.25
       ],
       "dates": [
         "12/10",
@@ -377,75 +151,75 @@
         "12/22",
         "12/23"
       ],
-      "deltaPct": 18,
-      "latest": 2.15,
+      "deltaPct": 100,
+      "latest": 0.25,
       "seriesLabel": "최근 14일",
       "subKeywords": [
         {
-          "keyword": "대구 fc 근황",
+          "keyword": "santa tracker 근황",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "대구 fc 프로필",
+          "keyword": "santa tracker 프로필",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "대구 fc 나이",
+          "keyword": "santa tracker 나이",
           "volume": "하",
           "trend": "신규",
-          "competition": "중",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "대구 fc 열애설",
+          "keyword": "santa tracker 열애설",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "대구 fc 논란",
+          "keyword": "santa tracker 논란",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "대구 fc 사건",
+          "keyword": "santa tracker 사건",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "대구 fc 반응",
+          "keyword": "santa tracker 반응",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "대구 fc 정리",
+          "keyword": "santa tracker 정리",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "대구 fc 이유",
+          "keyword": "santa tracker 이유",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "대구 fc 뜻",
+          "keyword": "santa tracker 뜻",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
@@ -454,25 +228,25 @@
       ]
     },
     {
-      "keyword": "광주광역시",
+      "keyword": "박성광",
       "category": "연예",
       "catKey": "culture",
-      "reason": "강진-광주고속도로 통행료 구간별 1천100~1천400원대",
+      "reason": "박성광♥이솔이, 20억 펜트하우스 떠난다…2년 만에 이사",
       "series": [
-        1.64,
-        1.53,
-        1.1,
-        1.02,
-        1.72,
-        1.82,
-        1.6,
+        1.4,
+        1.87,
+        2.17,
+        2.79,
+        2.42,
+        3.62,
         1.65,
-        1.53,
-        1.2,
-        1.06,
-        1.68,
-        1.42,
-        1.56
+        1.26,
+        1.02,
+        1.11,
+        1.57,
+        2.11,
+        1.5,
+        2.18
       ],
       "dates": [
         "12/10",
@@ -490,52 +264,200 @@
         "12/22",
         "12/23"
       ],
-      "deltaPct": 10,
-      "latest": 1.56,
+      "deltaPct": 45,
+      "latest": 2.18,
       "seriesLabel": "최근 14일",
       "subKeywords": [
         {
-          "keyword": "광주광역시 사건",
+          "keyword": "박성광 근황",
+          "volume": "중",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 5.48, 전일대비 +100%."
+        },
+        {
+          "keyword": "박성광 프로필",
+          "volume": "상",
+          "trend": "상승",
+          "competition": "하",
+          "reason": "검색 지수 44.52, 전일대비 +25%."
+        },
+        {
+          "keyword": "박성광 나이",
+          "volume": "중",
+          "trend": "상승",
+          "competition": "하",
+          "reason": "검색 지수 10.27, 전일대비 +7%."
+        },
+        {
+          "keyword": "박성광 열애설",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "박성광 논란",
           "volume": "하",
           "trend": "유지",
-          "competition": "상",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "광주광역시 반응",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "중",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "광주광역시 정리",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "상",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "광주광역시 이유",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "상",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "광주광역시 뜻",
+          "keyword": "박성광 사건",
           "volume": "하",
           "trend": "신규",
-          "competition": "상",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "박성광 반응",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "박성광 정리",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "박성광 이유",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "박성광 뜻",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         }
       ]
     },
     {
-      "keyword": "chuyển khoản",
+      "keyword": "김태규",
       "category": "연예",
       "catKey": "culture",
-      "reason": "Người đàn ông ở Cà Mau chuyển khoản 24.000.000 đồng vào tài khoản mang tên HANG NGOC D: Công an rà soát, xác minh giao dịch",
+      "reason": "극한대치에 멈춘 국회‥&apos;청년고용&apos; 등 민생법 폐기 위기",
+      "series": [
+        84.12,
+        100,
+        62.63,
+        48.03,
+        53.46,
+        50.98,
+        47.74,
+        49.7,
+        49.17,
+        47.82,
+        49.88,
+        39.15,
+        66.25,
+        92.01
+      ],
+      "dates": [
+        "12/10",
+        "12/11",
+        "12/12",
+        "12/13",
+        "12/14",
+        "12/15",
+        "12/16",
+        "12/17",
+        "12/18",
+        "12/19",
+        "12/20",
+        "12/21",
+        "12/22",
+        "12/23"
+      ],
+      "deltaPct": 39,
+      "latest": 92.01,
+      "seriesLabel": "최근 14일",
+      "subKeywords": [
+        {
+          "keyword": "김태규 근황",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "김태규 프로필",
+          "volume": "상",
+          "trend": "상승",
+          "competition": "하",
+          "reason": "검색 지수 96.26, 전일대비 +48%."
+        },
+        {
+          "keyword": "김태규 나이",
+          "volume": "하",
+          "trend": "상승",
+          "competition": "하",
+          "reason": "검색 지수 2.39, 전일대비 +14%."
+        },
+        {
+          "keyword": "김태규 열애설",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "김태규 논란",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "김태규 사건",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "김태규 반응",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "김태규 정리",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "김태규 이유",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "김태규 뜻",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        }
+      ]
+    },
+    {
+      "keyword": "수원 kt 대 안양 정관장",
+      "category": "연예",
+      "catKey": "culture",
+      "reason": "프로농구 정관장, 리드 내보내고 KCC서 뛴 에르난데스 영입",
       "series": [
         0,
         0,
@@ -573,70 +495,70 @@
       "seriesLabel": "최근 14일",
       "subKeywords": [
         {
-          "keyword": "chuyển khoản 근황",
+          "keyword": "수원 kt 대 안양 정관장 근황",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "chuyển khoản 프로필",
+          "keyword": "수원 kt 대 안양 정관장 프로필",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "chuyển khoản 나이",
+          "keyword": "수원 kt 대 안양 정관장 나이",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "chuyển khoản 열애설",
+          "keyword": "수원 kt 대 안양 정관장 열애설",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "chuyển khoản 논란",
+          "keyword": "수원 kt 대 안양 정관장 논란",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "chuyển khoản 사건",
+          "keyword": "수원 kt 대 안양 정관장 사건",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "chuyển khoản 반응",
+          "keyword": "수원 kt 대 안양 정관장 반응",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "chuyển khoản 정리",
+          "keyword": "수원 kt 대 안양 정관장 정리",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "chuyển khoản 이유",
+          "keyword": "수원 kt 대 안양 정관장 이유",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "chuyển khoản 뜻",
+          "keyword": "수원 kt 대 안양 정관장 뜻",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
@@ -645,25 +567,25 @@
       ]
     },
     {
-      "keyword": "삼성중공업",
+      "keyword": "부산 kcc 대 원주 db",
       "category": "연예",
       "catKey": "culture",
-      "reason": "경기도, ‘글로벌 AI 허브’ 유치 희망 8개 시 맞춤형 정책자문",
+      "reason": "[AI프리뷰] 24일 KBL 부산 KCC-DB전, &apos;최근 5경기 평균 90.6실점&apos; KCC 반등할까",
       "series": [
-        59.13,
-        48.87,
-        7.13,
-        5.73,
-        56.47,
-        52.12,
-        52.78,
-        51.78,
-        62.47,
-        9.98,
-        7.62,
-        62.88,
-        59.18,
-        57.83
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
       ],
       "dates": [
         "12/10",
@@ -681,215 +603,215 @@
         "12/22",
         "12/23"
       ],
-      "deltaPct": -2,
-      "latest": 57.83,
+      "deltaPct": 0,
+      "latest": 0,
       "seriesLabel": "최근 14일",
       "subKeywords": [
         {
-          "keyword": "삼성중공업 근황",
+          "keyword": "부산 kcc 대 원주 db 근황",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "삼성중공업 프로필",
+          "keyword": "부산 kcc 대 원주 db 프로필",
           "volume": "하",
           "trend": "신규",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "삼성중공업 나이",
+          "keyword": "부산 kcc 대 원주 db 나이",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "부산 kcc 대 원주 db 열애설",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "부산 kcc 대 원주 db 논란",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "부산 kcc 대 원주 db 사건",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "부산 kcc 대 원주 db 반응",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "부산 kcc 대 원주 db 정리",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "부산 kcc 대 원주 db 이유",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "부산 kcc 대 원주 db 뜻",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        }
+      ]
+    },
+    {
+      "keyword": "트로트",
+      "category": "연예",
+      "catKey": "culture",
+      "reason": "택배·배달 뛰던 슈스케 준우승자, 조영수 마스터 &apos;소름 유발&apos; 출연자..&apos;미스터트롯4&apos;, 성탄 전야 안방 달군다",
+      "series": [
+        11.44,
+        13.07,
+        15.81,
+        10.98,
+        9.38,
+        10.41,
+        10.02,
+        13.21,
+        12.75,
+        15.1,
+        11.97,
+        11.01,
+        11.76,
+        11.15
+      ],
+      "dates": [
+        "12/10",
+        "12/11",
+        "12/12",
+        "12/13",
+        "12/14",
+        "12/15",
+        "12/16",
+        "12/17",
+        "12/18",
+        "12/19",
+        "12/20",
+        "12/21",
+        "12/22",
+        "12/23"
+      ],
+      "deltaPct": -5,
+      "latest": 11.15,
+      "seriesLabel": "최근 14일",
+      "subKeywords": [
+        {
+          "keyword": "트로트 근황",
           "volume": "하",
           "trend": "신규",
           "competition": "중",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "삼성중공업 열애설",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "삼성중공업 논란",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "삼성중공업 사건",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "삼성중공업 반응",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "삼성중공업 정리",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "삼성중공업 이유",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "삼성중공업 뜻",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        }
-      ]
-    },
-    {
-      "keyword": "장기 기증",
-      "category": "연예",
-      "catKey": "culture",
-      "reason": "10살 아들의 영웅 40대 아빠, 장기기증으로 5명에게 새 삶",
-      "series": [
-        0.17,
-        0.17,
-        0.09,
-        0.11,
-        0.12,
-        0.13,
-        0.13,
-        0.17,
-        0.15,
-        0.09,
-        0.1,
-        0.13,
-        0.15,
-        0.14
-      ],
-      "dates": [
-        "12/10",
-        "12/11",
-        "12/12",
-        "12/13",
-        "12/14",
-        "12/15",
-        "12/16",
-        "12/17",
-        "12/18",
-        "12/19",
-        "12/20",
-        "12/21",
-        "12/22",
-        "12/23"
-      ],
-      "deltaPct": -7,
-      "latest": 0.14,
-      "seriesLabel": "최근 14일",
-      "subKeywords": [
-        {
-          "keyword": "장기 기증 근황",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "장기 기증 프로필",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%."
-        },
-        {
-          "keyword": "장기 기증 나이",
+          "keyword": "트로트 프로필",
           "volume": "하",
           "trend": "신규",
           "competition": "중",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "장기 기증 열애설",
+          "keyword": "트로트 나이",
           "volume": "하",
           "trend": "신규",
-          "competition": "하",
+          "competition": "중",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "장기 기증 논란",
-          "volume": "하",
-          "trend": "유지",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "장기 기증 사건",
-          "volume": "하",
-          "trend": "유지",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "장기 기증 반응",
+          "keyword": "트로트 열애설",
           "volume": "하",
           "trend": "신규",
-          "competition": "하",
+          "competition": "중",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "장기 기증 정리",
+          "keyword": "트로트 논란",
           "volume": "하",
           "trend": "신규",
-          "competition": "하",
+          "competition": "중",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "장기 기증 이유",
+          "keyword": "트로트 사건",
           "volume": "하",
           "trend": "신규",
-          "competition": "하",
+          "competition": "중",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "장기 기증 뜻",
+          "keyword": "트로트 반응",
           "volume": "하",
-          "trend": "유지",
-          "competition": "하",
+          "trend": "신규",
+          "competition": "중",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "트로트 정리",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "중",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "트로트 이유",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "중",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "트로트 뜻",
+          "volume": "상",
+          "trend": "상승",
+          "competition": "중",
+          "reason": "검색 지수 63.64, 전일대비 +17%."
         }
       ]
     },
     {
-      "keyword": "안랩",
+      "keyword": "강남구",
       "category": "연예",
       "catKey": "culture",
-      "reason": "5만원→34만원대…AI 해킹 공포에 몸값 &apos;껑충&apos;[종목e슈]",
+      "reason": "속도내는 강남 재건축···강남구, 대한민국 도시행정 대상 수상",
       "series": [
-        24.45,
-        22.29,
-        4.28,
-        3.62,
-        46.79,
-        44.73,
-        51.61,
-        87.14,
-        71.86,
-        13.14,
-        8.77,
-        100,
-        66.24,
-        58.38
+        0.71,
+        0.58,
+        0.44,
+        0.45,
+        0.63,
+        0.74,
+        0.64,
+        0.56,
+        0.63,
+        0.42,
+        0.41,
+        0.54,
+        0.64,
+        0.53
       ],
       "dates": [
         "12/10",
@@ -907,102 +829,215 @@
         "12/22",
         "12/23"
       ],
-      "deltaPct": -12,
-      "latest": 58.38,
+      "deltaPct": -17,
+      "latest": 0.53,
       "seriesLabel": "최근 14일",
       "subKeywords": [
         {
-          "keyword": "안랩 근황",
+          "keyword": "강남구 근황",
           "volume": "하",
           "trend": "신규",
+          "competition": "중",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "강남구 프로필",
+          "volume": "하",
+          "trend": "유지",
+          "competition": "상",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "강남구 나이",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "상",
+          "reason": "검색 지수 0, 전일대비 +0%."
+        },
+        {
+          "keyword": "강남구 열애설",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "중",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "강남구 논란",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "중",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "강남구 사건",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "중",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "강남구 반응",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "중",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "강남구 정리",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "중",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "강남구 이유",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "중",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "강남구 뜻",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "중",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        }
+      ]
+    },
+    {
+      "keyword": "조영남",
+      "category": "연예",
+      "catKey": "culture",
+      "reason": "조영남이 본 101명의 스타들…&quot;윤여정이 내겐 가장 빛나는 천재&quot;",
+      "series": [
+        17.55,
+        16.48,
+        45.4,
+        20.36,
+        26.93,
+        17.87,
+        15.56,
+        23.77,
+        24.62,
+        25.51,
+        26.79,
+        25.9,
+        29.38,
+        23.52
+      ],
+      "dates": [
+        "12/10",
+        "12/11",
+        "12/12",
+        "12/13",
+        "12/14",
+        "12/15",
+        "12/16",
+        "12/17",
+        "12/18",
+        "12/19",
+        "12/20",
+        "12/21",
+        "12/22",
+        "12/23"
+      ],
+      "deltaPct": -20,
+      "latest": 23.52,
+      "seriesLabel": "최근 14일",
+      "subKeywords": [
+        {
+          "keyword": "조영남 근황",
+          "volume": "하",
+          "trend": "유지",
           "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "안랩 프로필",
-          "volume": "하",
-          "trend": "신규",
+          "keyword": "조영남 프로필",
+          "volume": "중",
+          "trend": "하락",
           "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%."
+          "reason": "검색 지수 23.13, 전일대비 -23%."
         },
         {
-          "keyword": "안랩 나이",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "안랩 열애설",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "안랩 논란",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "안랩 사건",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "안랩 반응",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "안랩 정리",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "안랩 이유",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "하",
-          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
-        },
-        {
-          "keyword": "안랩 뜻",
+          "keyword": "조영남 나이",
           "volume": "상",
           "trend": "하락",
           "competition": "하",
-          "reason": "검색 지수 50, 전일대비 -33%."
+          "reason": "검색 지수 55.22, 전일대비 -8%."
+        },
+        {
+          "keyword": "조영남 열애설",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "조영남 논란",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "조영남 사건",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "조영남 반응",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "조영남 정리",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "조영남 이유",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
+        },
+        {
+          "keyword": "조영남 뜻",
+          "volume": "하",
+          "trend": "신규",
+          "competition": "하",
+          "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         }
       ]
     },
     {
-      "keyword": "경찰관",
-      "category": "정치",
-      "catKey": "politics",
-      "reason": "[게시판] 스타벅스, 해양경찰관에 무료 커피…5천만원 기부도",
+      "keyword": "김민",
+      "category": "연예",
+      "catKey": "culture",
+      "reason": "산불 뛰어든 근육질 배우, 올해 ‘제야의 종’ 울린다",
       "series": [
-        0.18,
-        0.18,
-        0.12,
-        0.12,
-        0.18,
-        0.17,
-        0.16,
-        0.14,
-        0.15,
-        0.1,
-        0.1,
-        0.15,
-        0.18,
-        0.14
+        5.75,
+        5.9,
+        11.65,
+        7.3,
+        7.93,
+        6.37,
+        5.18,
+        6.65,
+        53.41,
+        100,
+        62.24,
+        45.91,
+        21.19,
+        17.02
       ],
       "dates": [
         "12/10",
@@ -1020,78 +1055,78 @@
         "12/22",
         "12/23"
       ],
-      "deltaPct": -22,
-      "latest": 0.14,
+      "deltaPct": -20,
+      "latest": 17.02,
       "seriesLabel": "최근 14일",
       "subKeywords": [
         {
-          "keyword": "경찰관 이유",
+          "keyword": "김민 근황",
           "volume": "하",
-          "trend": "신규",
-          "competition": "상",
+          "trend": "유지",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%."
         },
         {
-          "keyword": "경찰관 전망",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "상",
-          "reason": "검색 지수 0, 전일대비 +0%."
+          "keyword": "김민 프로필",
+          "volume": "상",
+          "trend": "하락",
+          "competition": "하",
+          "reason": "검색 지수 14.3, 전일대비 -21%."
         },
         {
-          "keyword": "경찰관 정리",
-          "volume": "하",
-          "trend": "신규",
-          "competition": "상",
-          "reason": "검색 지수 0, 전일대비 +0%."
+          "keyword": "김민 나이",
+          "volume": "상",
+          "trend": "하락",
+          "competition": "하",
+          "reason": "검색 지수 9.43, 전일대비 -21%."
         },
         {
-          "keyword": "경찰관 논란",
+          "keyword": "김민 열애설",
           "volume": "하",
           "trend": "신규",
-          "competition": "상",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "경찰관 반응",
+          "keyword": "김민 논란",
           "volume": "하",
-          "trend": "신규",
-          "competition": "상",
+          "trend": "유지",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "경찰관 배경",
+          "keyword": "김민 사건",
           "volume": "하",
           "trend": "신규",
-          "competition": "상",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "경찰관 총정리",
+          "keyword": "김민 반응",
           "volume": "하",
           "trend": "신규",
-          "competition": "상",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "경찰관 입장",
+          "keyword": "김민 정리",
           "volume": "하",
           "trend": "신규",
-          "competition": "상",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "경찰관 영향",
+          "keyword": "김민 이유",
           "volume": "하",
           "trend": "신규",
-          "competition": "상",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         },
         {
-          "keyword": "경찰관 뜻",
+          "keyword": "김민 뜻",
           "volume": "하",
           "trend": "신규",
-          "competition": "상",
+          "competition": "하",
           "reason": "검색 지수 0, 전일대비 +0%. (참고값, 개별 검증 전)"
         }
       ]
